@@ -19,7 +19,9 @@ Nickeyシリーズのビルド・セットアップガイドです。
 ## Nickey44A
 
 - [Nickey44A ビルドガイド]({{ '/nickey44a/' | relative_url }})
-- [Nickey44A-PAD ビルドガイド]({{ '/nickey44a-pad/' | relative_url }})
+- Nickey44A-PAD ビルドガイド
+  - [44A基板ベース版（42キー）]({{ '/nickey44a-pad/' | relative_url }}) — TPS43変換基板をはんだ付け
+  - [44A-PAD専用基板版（44キー）]({{ '/nickey44a-pad-v2/' | relative_url }}) — TPS43を専用基板に直接接続
 - [Nickey44A カスタム（トラックパッド・トラックポイント）]({{ '/nickey44a/custom/' | relative_url }})
 
 

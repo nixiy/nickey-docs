@@ -1,11 +1,17 @@
 ---
 layout: default
-title: Nickey44A-PAD ビルドガイド
-description: Nickey44A-PADの組み立て、TPS43トラックパッドの取り付け、Firmwareの書き込みと動作確認
+title: Nickey44A-PAD ビルドガイド（44A基板ベース版・42キー）
+description: Nickey44A基板を使う42キー版の組み立て、TPS43トラックパッドの取り付け、Firmwareの書き込みと動作確認
 image: /assets/images/nickey44a-pad-hero.jpg
 ---
 
 # Nickey44A-PAD ビルドガイド
+
+<div class="callout callout-note" role="note" aria-label="対象の基板">
+  <p class="callout-title">44A基板ベース版（42キー）</p>
+  <p>このページは、Nickey44Aの基板にTPS43変換基板をはんだ付けするタイプが対象です。親指キーは左右に3個ずつあります。</p>
+  <p>基板に「Nickey44A-PAD」と印字され、親指キーが左右に4個ずつある場合は、<a href="{{ '/nickey44a-pad-v2/' | relative_url }}">44A-PAD専用基板版（44キー）のビルドガイド</a>をご覧ください。</p>
+</div>
 
 ![Nickey44A ロゴ]({{ '/assets/images/nickey44a-logo.png' | relative_url }}){: .nickey44a-logo width="480" }
 
@@ -36,7 +42,7 @@ image: /assets/images/nickey44a-pad-hero.jpg
 Nickey44A-PADの主な特徴は次のとおりです。
 
 - 無線接続対応
-- 42キーのオーソリニア配列
+- 42キーのオーソリニア配列（片側21キー、親指キーは各3個）
 - 左右にTPS43トラックパッドを搭載
 - Choc v2対応のロープロファイル設計
 - 17 mmの狭ピッチ
@@ -265,9 +271,9 @@ FFCケーブルを接続する前に、TPS43のタッチ面へオーバーレイ
 
 設定ファイルとキーマップは、[nixiy/zmk-config-nickey44a-pad の `main` ブランチ](https://github.com/nixiy/zmk-config-nickey44a-pad/tree/main)にあります。
 
-標準のFirmwareは、PAD用リポジトリの[`firmware/v1.0.0/`](https://github.com/nixiy/zmk-config-nickey44a-pad/tree/main/firmware/v1.0.0)からダウンロードしてください。左右のUF2は、TPS43トラックパッド対応版に更新されています。各UF2のファイルページを開き、「Download raw file」から保存します。
+44A基板ベース版のFirmwareは、PAD用リポジトリの[`firmware/v1.0.0/`](https://github.com/nixiy/zmk-config-nickey44a-pad/tree/main/firmware/v1.0.0)からダウンロードしてください。左右のUF2は、TPS43トラックパッド対応版に更新されています。各UF2のファイルページを開き、「Download raw file」から保存します。
 
-無印Nickey44A用のFirmwareとファイル名が共通なので、**ファイル名だけで判断せず、PAD用リポジトリからダウンロードしていることを確認してください。** 更新前のUF2を保存している場合は、左右とも現在の配布ファイルをダウンロードし直してください。
+無印Nickey44A用や44A-PAD専用基板版（44キー）とファイル名が共通なので、**ファイル名だけで判断せず、PAD用リポジトリからダウンロードしていることを確認してください。** 更新前のUF2を保存している場合は、左右とも現在の配布ファイルをダウンロードし直してください。
 
 キーマップを変更する場合は、同リポジトリをForkし、[GitHub Actions](https://github.com/nixiy/zmk-config-nickey44a-pad/actions)で生成したFirmwareを使用します。ビルドとArtifactsのダウンロード方法は、[キーマップの変更方法の手順4・5]({{ '/guides/keymap/' | relative_url }})を参照してください。
 
