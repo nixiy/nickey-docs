@@ -73,6 +73,7 @@ FFCケーブルの接続は、このページの専用基板版の写真を参�
 
 ### キット付属品の入手先（紛失・破損・個別調達用）
 
+- [電源スライドスイッチ ISH-1260-HA-G（秋月電子通商）](https://akizukidenshi.com/catalog/g/g115370/)
 - [単4電池用マイナス端子（MonotaRO）](https://www.monotaro.com/p/8835/2521/)
 - [単4電池用プラス端子（MonotaRO）](https://www.monotaro.com/p/8835/2512/)
 - [Choc v2 ホットスワップソケット](https://shop.beekeeb.jp/products/kailh-choc-hotswap-sockets)
