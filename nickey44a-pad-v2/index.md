@@ -2,7 +2,7 @@
 layout: default
 title: Nickey44A-PAD ビルドガイド（専用基板版・44キー）
 description: Nickey44A-PAD専用基板を使う44キー版の部品一覧、TPS43の接続先、専用Firmwareの書き込み、動作確認とペアリング
-image: /assets/images/nickey44a-logo.png
+image: /nickey44a-pad-v2/images/thumbnail.jpg
 ---
 
 # Nickey44A-PAD ビルドガイド
