@@ -134,6 +134,14 @@ FFCケーブルの接続は、このページの専用基板版の写真を参�
 
 ### 電源スライドスイッチ
 
+**動画　電源スイッチの取り付け、ピンの切断、カバーの装着**（右手側の例・約18秒・無音）
+
+<video class="video-embed" controls playsinline preload="metadata" aria-label="電源スイッチの取り付け、ピンの切断、カバーの装着（右手側）" src="{{ '/nickey44a-pad-v2/videos/power-switch-install.mp4' | relative_url }}">
+  <a href="{{ '/nickey44a-pad-v2/videos/power-switch-install.mp4' | relative_url }}">動画を開く（MP4）</a>
+</video>
+
+動画の後半では、ケースに収める直前に行うカバーの取り付けを紹介します。
+
 1. 基板表側の「＋」「−」の間にある3つの穴にスイッチのピンを差し込みます。**つまみが基板の外側に出る向き**に合わせます。
 
    ![基板の縁から外側につまみが出るように置いた電源スライドスイッチ]({{ '/nickey44a-pad-v2/images/soldering/switch-front.jpg' | relative_url }})
@@ -149,6 +157,10 @@ FFCケーブルの接続は、このページの専用基板版の写真を参�
 4. 端のピンを1本だけはんだ付けし、スイッチが浮いたり傾いたりしていないか確認します。残りの2本をはんだ付けし、隣り合うピンがはんだでつながっていないことを確認します。
 
    ![基板裏側で電源スイッチの3本のピンをはんだ付けした状態]({{ '/nickey44a-pad-v2/images/soldering/switch-back.jpg' | relative_url }})
+
+5. はんだが固まったら、保護メガネを着用し、基板裏面に出た3本のピンの余分な部分をニッパーで切ります。はんだに刃を当てないでください。切れ端が飛び散らないようにし、基板上に残っていないか確認してください。
+
+[ピンの切断を動画で見る（8.5秒から）]({{ '/nickey44a-pad-v2/videos/power-switch-install.mp4' | relative_url }}#t=8.5)
 
 ### Seeed Studio XIAOの取り付け
 
@@ -192,7 +204,13 @@ USB Type-C端子が基板の外側を向いていることを確認し、両側�
   <p>端子は電池を保持する機械部品でもあります。<strong>端子がPCBにまっすぐ密着していること</strong>を確認してから、はんだ付けしてください。端子が浮いた状態で固定すると、電池の着脱時に端子やPCBへ過度な力が掛かります。</p>
 </div>
 
-1. プラス端子とマイナス端子を確認します。端子は出荷時に折り曲げ済みです。**曲げ直したり、向きを変えたりしないでください。**
+**動画　単4電池端子の極性と差し込み、ピンの仮固定**（右手側の例・約14秒・無音）
+
+<video class="video-embed" controls playsinline preload="metadata" aria-label="単4電池端子の極性と差し込み、ピンの仮固定（右手側）" src="{{ '/nickey44a-pad-v2/videos/aaa-terminals.mp4' | relative_url }}">
+  <a href="{{ '/nickey44a-pad-v2/videos/aaa-terminals.mp4' | relative_url }}">動画を開く（MP4）</a>
+</video>
+
+1. プラス端子とマイナス端子を確認します。端子は出荷時に折り曲げ済みです。**あらかじめ曲がっている部分は曲げ直さず、そのままの向きで取り付けてください。**
 
    ![プラス端子とマイナス端子の形状]({{ '/nickey44a-pad/images/aaa-terminal/01-terminal-types.jpg' | relative_url }})
    ![折り曲げ済みの単4電池端子]({{ '/nickey44a-pad/images/aaa-terminal/02-terminal-orientation.jpg' | relative_url }})
@@ -203,7 +221,7 @@ USB Type-C端子が基板の外側を向いていることを確認し、両側�
    ![PCBに差し込んだプラス端子]({{ '/nickey44a-pad/images/aaa-terminal/03-plus-terminal-inserted.jpg' | relative_url }})
    ![PCBに差し込んだマイナス端子]({{ '/nickey44a-pad/images/aaa-terminal/04-minus-terminal-inserted.jpg' | relative_url }})
 
-4. PCB表側へ出たピンをペンチで折り曲げ、端子を仮固定します。このときも端子が浮いたり傾いたりしていないことを確認します。ピンが硬く曲げにくい場合は、PCBをたわませるほどの力を掛けず、いったん手を止めてペンチのつかむ位置を確認してください。
+4. PCB表側へ出たピンをペンチでL字に曲げ、端子を仮固定します。プラス側もマイナス側も、根元を端子本体のほうへ倒し、穴のある先端は上向きに残して端子の背面に沿わせます。このときも端子が浮いたり傾いたりしていないことを確認します。ピンが硬く曲げにくい場合は、PCBをたわませるほどの力を掛けず、いったん手を止めてペンチのつかむ位置を確認してください。
 
    ![プラス端子のピンを折り曲げて仮固定した状態]({{ '/nickey44a-pad/images/aaa-terminal/05-plus-terminal-pins-bent.jpg' | relative_url }})
    ![マイナス端子のピンを折り曲げて仮固定した状態]({{ '/nickey44a-pad/images/aaa-terminal/06-minus-terminal-pins-bent.jpg' | relative_url }})
@@ -237,6 +255,12 @@ TPS43のタッチ面にオーバーレイを貼ってから、基板の印字を
 
 #### 専用基板側のFFCケーブルの接続
 
+**動画　FFCの接続と取り回し、TPS43の収納**（右手側の例・20秒・無音）
+
+<video class="video-embed" controls playsinline preload="metadata" aria-label="FFCの接続と取り回し、TPS43の収納（右手側）" src="{{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}">
+  <a href="{{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}">動画を開く（MP4）</a>
+</video>
+
 1. 基板の裏面を上にして置き、**「TPS43」と印字されたコネクター**を確認します。FFCケーブルの先端は、青い補強板が上（基板から離れる側）、金属の接点面が下（基板側）になる向きにします。
 
    ![基板裏面のTPS43コネクターと、青い補強板を上に向けたFFCケーブル]({{ '/nickey44a-pad-v2/images/ffc/A7V00406.JPG' | relative_url }})
@@ -258,6 +282,8 @@ TPS43のタッチ面にオーバーレイを貼ってから、基板の印字を
    ![TPS43コネクターの隣の四角い穴にFFCケーブルを通し、基板の表側へ出した状態]({{ '/nickey44a-pad-v2/images/ffc/A7V00410.JPG' | relative_url }})
 
 #### TPS43側のFFCケーブルの接続
+
+[TPS43側のスライド式ロックの操作を動画で見る（9.35秒から）]({{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}#t=9.35)
 
 1. TPS43の裏面（緑色の基板に部品が載っている面）を上にして置き、コネクターを確認します。
 
@@ -316,6 +342,10 @@ TPS43のタッチ面にオーバーレイを貼ってから、基板の印字を
 
 ### FFCケーブルの取り回しとパッドの固定
 
+[FFCを穴に通す場面から見る]({{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}#t=4.85) ／ [TPS43を枠に収める場面から見る]({{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}#t=14.2)
+
+右手側では切り欠きを右に、左手側では左に向けます。FFCはねじらず、中央付近でゆるく折り返します。
+
 基板表側へ出したFFCケーブルは、写真のようにパッド収納部へ収めます。TPS43を裏返してケースに収める際は、ケーブルにゆるいカーブを残し、コネクターに力が掛からないようにしてください。
 
 ![ケースのTPS43用の穴から出したFFCケーブルをゆるく曲げ、裏返したTPS43に接続した状態]({{ '/nickey44a-pad-v2/images/ffc/A7V00415.JPG' | relative_url }})
@@ -329,6 +359,8 @@ TPS43のタッチ面が上を向き、ケースの枠に収まるようにしま
 {% comment %}撮影 10・14〜16：左右ごとの折りたたみ途中、収納位置、固定途中、固定後。実物の工程順に掲載する。{% endcomment %}
 
 ### ケースの固定
+
+[電源スイッチカバーの取り付けを動画で見る（13.5秒から）]({{ '/nickey44a-pad-v2/videos/power-switch-install.mp4' | relative_url }}#t=13.5)
 
 1. **電源スイッチカバーを取り付けます。** 基板をケースに収める前に、カバーのくぼみをスライドスイッチのつまみに合わせます。カバーの出っ張りが基板の外側を向くようにします。無理な力を掛けず、カバーを動かすとスイッチのつまみも動くことを確認してください。
 
