@@ -257,6 +257,8 @@ TPS43のタッチ面にオーバーレイを貼ってから、基板の印字を
 
 **動画　FFCの接続と取り回し、TPS43の収納**（右手側の例・20秒・無音）
 
+動画は右手側の例です。TPS43をケースに収めるときは、タッチ面を上にして、**左手側は切り欠きを左に、右手側は右に**向けてください。
+
 <video class="video-embed" controls playsinline preload="metadata" aria-label="FFCの接続と取り回し、TPS43の収納（右手側）" src="{{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}">
   <a href="{{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}">動画を開く（MP4）</a>
 </video>
@@ -344,7 +346,7 @@ TPS43のタッチ面にオーバーレイを貼ってから、基板の印字を
 
 [FFCを穴に通す場面から見る]({{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}#t=4.85) ／ [TPS43を枠に収める場面から見る]({{ '/nickey44a-pad-v2/videos/ffc-tps43.mp4' | relative_url }}#t=14.2)
 
-右手側では切り欠きを右に、左手側では左に向けます。FFCはねじらず、中央付近でゆるく折り返します。
+TPS43のタッチ面を上にしたとき、切り欠きは**左手側では左、右手側では右**を向きます。FFCはねじらず、中央付近でゆるく折り返します。
 
 基板表側へ出したFFCケーブルは、写真のようにパッド収納部へ収めます。TPS43を裏返してケースに収める際は、ケーブルにゆるいカーブを残し、コネクターに力が掛からないようにしてください。
 
